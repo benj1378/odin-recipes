@@ -4,7 +4,60 @@ h1 {
     background-color: rgb(250, 237, 221);
     text-align: center;
 }
+/* Using a Type Selector */
+h2 {
+    color: #8b4513;
+    background-color: #e8dcc8;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 26px;
+    font-weight: bold;
+    text-align: left;
+}
+/* Using a Class Selector */
+.recipe-description {
+    color: #333333;
+    background-color: #fff8ef;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: normal;
+    text-align: left;
+}
 
-img {
-    align-items: center;
+/* Using an ID Selector */
+#home-link {
+    color: white;
+    background-color: #8b4513;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Using a Grouping Selector */
+ul, ol {
+    color: #333333;
+    background-color: #fff8ef;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: normal;
+    text-align: left;
+} 
+
+/* Using a Chaining Selector */
+.recipe-description.important {
+    color: #8b4513;
+    background-color: #faeddd;
+    font-weight: bold;
+}
+
+/* Descendant Combinator */
+.ingredients-list li {
+    color: #8b4513;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* Width in CSS */
+.recipe-image {
+    width: 400px;
+    height: auto;
 }
